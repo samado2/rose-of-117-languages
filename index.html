@@ -3,15 +3,40 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rose of 117 Languages</title>
+  <title>For Nuha, with love 🌹</title>
+  <meta name="description" content="A rose in 117 languages, just for Nuha." />
+  <meta property="og:title" content="For Nuha, with love 🌹" />
+  <meta property="og:description" content="In 117 languages, my heart still chooses you." />
+  <meta name="theme-color" content="#030305" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+Arabic:wght@400;500&family=Noto+Sans+Armenian:wght@400;500&family=Noto+Sans+Bengali:wght@400;500&family=Noto+Sans+Devanagari:wght@400;500&family=Noto+Sans+Ethiopic:wght@400;500&family=Noto+Sans+Georgian:wght@400;500&family=Noto+Sans+Gujarati:wght@400;500&family=Noto+Sans+Gurmukhi:wght@400;500&family=Noto+Sans+Hebrew:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Sans+KR:wght@400;500&family=Noto+Sans+Kannada:wght@400;500&family=Noto+Sans+Khmer:wght@400;500&family=Noto+Sans+Lao:wght@400;500&family=Noto+Sans+Malayalam:wght@400;500&family=Noto+Sans+Myanmar:wght@400;500&family=Noto+Sans+Oriya:wght@400;500&family=Noto+Sans+SC:wght@400;500&family=Noto+Sans+Sinhala:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Noto+Sans+Tamil:wght@400;500&family=Noto+Sans+Telugu:wght@400;500&family=Noto+Sans+Thai:wght@400;500&family=Noto+Sans:wght@400;500&family=Noto+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <style>
+    .dedication {position:absolute;top:70px;left:50%;transform:translateX(-50%);width:min(90%,450px);text-align:center;z-index:2;pointer-events:none;color:#fbeef2;text-shadow:0 0 26px #ff4f8660;}
+    .dedication .eyebrow {font:500 10px "JetBrains Mono",monospace;letter-spacing:.28em;text-transform:uppercase;color:#ffb3c9;}
+    .dedication h1 {font:italic 500 clamp(38px,5.5vw,64px)/1.05 "Cormorant Garamond",Georgia,serif;margin:6px 0 0;}
+    .dedication .heart {color:#ff719d;font-size:.52em;vertical-align:middle;}
+    body.exploring .dedication {top:110px;}
+    .quote {padding-inline:20px;}
+    .quote strong {font-weight:500;color:#ffb3c9;}
+    @media(max-width:760px){
+      body.full .chips {display:none;}
+      body.full .controls {top:14px;right:14px;left:14px;justify-content:center;gap:5px;}
+      body.full .controls button {font-size:10px;padding:8px 10px;}
+      body.full .dedication {top:66px;}
+      body.full.exploring .dedication {top:142px;}
+      body.full .quote {font-size:21px;bottom:100px;}
+      body.full .stats {left:24px;bottom:42px;gap:12px;}
+      body.full .spot {right:18px;bottom:100px;max-width:80%;}
+      body.exploring:has(.results button) .dedication {opacity:0;}
+    }
+  </style>
 </head>
 <body>
   <div id="stage">
     <section class="viewport" id="viewport">
       <canvas id="gl"></canvas>
+      <header class="dedication"><div class="eyebrow">A rose just for you</div><h1>For Nuha <span class="heart">♥</span></h1></header>
       <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
 
       <div class="chips" id="chips">
@@ -50,13 +75,13 @@
         <div class="spot-mean">= “i love you”</div>
       </div>
 
-      <div class="quote" id="quote">Love has no language,<br />yet every language knows how to express it.</div>
+      <div class="quote" id="quote">In 117 languages,<br /><strong>my heart still chooses you.</strong></div>
 
       <div class="track"><div class="fill" id="progress"></div></div>
       <div class="timer" id="timer">00:00</div>
     </section>
 
-    <div class="caption">22,186 ways to say <em>“i love you”</em><br /><span>one rose · 117 languages · pure code</span></div>
+    <div class="caption">For Nuha, <em>with love</em><br /><span>one rose · 117 languages · 22,186 I love yous</span></div>
 
     <section class="term">
       <div class="term-head">
